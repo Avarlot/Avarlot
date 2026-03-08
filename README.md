@@ -12,3 +12,9 @@ Operations • Growth • Systems • Automation • Data • AI tools
 
 ## Goal
 Turning messy processes into clear systems and scalable workflows.
+
+## Repositories you'll find here
+- Growth experiments and frameworks
+- Automation learning projects
+- Data analysis practice
+- Notes on systems, operations, and AI
